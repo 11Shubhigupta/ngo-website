@@ -1,0 +1,100 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    transition: background-color 0.3s ease, padding 0.3s ease;
+}
+
+.navbar.scrolled {
+    background-color: #0d6efd !important;
+    padding: 10px 0;
+}
+
+/* Hero Section with parallax */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.4)),
+                url('https://images.unsplash.com/photo-1509099836639-18ba1795216d') center/cover fixed no-repeat;
+    height: 100vh;
+    color: white;
+}
+
+/* Fade Animations */
+.animate-fade {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.animate-fade-delay {
+    animation: fadeIn 1.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Section fade on scroll */
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+.img-fluid rounded shadow hover-lift{
+    border-radius: 10px;
+    border-color: blue;
+    box-shadow: #0f203a;
+    animation: fadeIn 1.2s ease-in-out;
+    
+
+}
+/* Hover effects */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.btn-glow {
+    transition: 0.3s ease;
+}
+.btn-glow:hover {
+    box-shadow: 0 0 20px rgba(13,110,253,0.7);
+}
+
+/* Volunteer Form */
+form input, form textarea {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    transition: 0.3s;
+}
+form input:focus, form textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,0.5);
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
